@@ -1,0 +1,10 @@
+{
+    "name":"do-you-belive-in-gravity",
+    "descriptor":"ABI-C for build engine",
+    "license":"Apache-2.0",
+    "version-string":"0.0.0",
+    "dependencies":[
+        "joltphysics",
+        "recastnavigation"
+    ]
+}
